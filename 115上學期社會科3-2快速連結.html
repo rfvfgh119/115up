@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>六號戰情室：115上學期 社會科 3-2 快速連結</title>
+    
+    <style>
+        :root {
+            --primary-color: #1a252f;
+            --accent-color: #e67e22;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-main: #2c3e50;
+            --text-light: #7f8c8d;
+            --yt-color: #d32f2f;
+            --sp-color: #1DB954;
+            --quiz-color: #8e44ad;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Microsoft JhengHei', 'PingFang TC', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #2c3e50 100%);
+            color: white;
+            text-align: center;
+            padding: 3.5rem 1rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        header h1 {
+            font-size: 2.2rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        header p {
+            font-size: 1.1rem;
+            color: #bdc3c7;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .intro-box {
+            background-color: #fff;
+            border-left: 6px solid var(--accent-color);
+            padding: 1.8rem;
+            border-radius: 8px;
+            margin-bottom: 3rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            font-size: 1.05rem;
+        }
+        .intro-box strong {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            color: var(--primary-color);
+            margin: 2.5rem 0 1.5rem 0;
+            padding-bottom: 10px;
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.8rem 1.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+            border-top: 4px solid var(--accent-color);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+        }
+
+        .tag-group {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+        .card-tag {
+            background-color: #fef0e6;
+            color: var(--accent-color);
+            font-size: 0.85rem;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 20px;
+        }
+        .tag-grade {
+            background-color: #e3f2fd;
+            color: #2980b9;
+        }
+        .tag-unit {
+            background-color: #eceff1;
+            color: #455a64;
+        }
+
+        .card-title {
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            line-height: 1.5;
+            flex-grow: 1;
+        }
+
+        .btn-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            text-align: center;
+            padding: 11px 10px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        .btn-yt {
+            background-color: #ffebee;
+            color: var(--yt-color);
+            border: 1px solid #ffcdd2;
+        }
+        .btn-yt:hover {
+            background-color: var(--yt-color);
+            color: white;
+        }
+
+        .btn-sp {
+            background-color: #e8f5e9;
+            color: var(--sp-color);
+            border: 1px solid #c8e6c9;
+        }
+        .btn-sp:hover {
+            background-color: var(--sp-color);
+            color: white;
+        }
+
+        .btn-quiz {
+            width: 100%;
+            background-color: #f3e5f5;
+            color: var(--quiz-color);
+            border: 1px solid #e1bee7;
+        }
+        .btn-quiz:hover {
+            background-color: var(--quiz-color);
+            color: white;
+        }
+
+        /* 贊助區塊樣式 */
+        .support-section {
+            text-align: center;
+            padding: 3.5rem 1.5rem;
+            background-color: #ffffff;
+            border-top: 3px dashed #bdc3c7;
+            margin-top: 4rem;
+        }
+        .support-section h3 {
+            color: var(--primary-color);
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+        }
+        .support-section p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .qr-code {
+            max-width: 220px;
+            width: 100%;
+            height: auto;
+            margin: 0 auto 1.5rem auto;
+            border: 1px solid #e0e6ed;
+            border-radius: 12px;
+            padding: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            display: block;
+        }
+        .btn-support {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+        }
+        .btn-support:hover {
+            background-color: #d35400;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 1rem;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            background-color: #ecf0f1;
+            border-top: 1px solid #e0e6ed;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>社會科 3-2 單元快速連結 🎯</h1>
+    <p>115 上學期｜五、六年級全版本「尋常三寶」：看動畫、聽 Podcast、刷互動測驗</p>
+</header>
+
+<div class="container">
+    <div class="intro-box">
+        <strong>💡 戰情室進度推進：</strong>
+        3-2 單元考點最密集！五年級涵蓋清代開港通商、原住民族生活與臺灣山林礦業史；六年級則切入能源科技、科技島與區域城鄉發展等素養時事。請跟著「YouTube 視覺理解 ➔ Podcast 聽覺複習 ➔ 互動網頁測驗」三步驟，無痛理清脈絡！
+    </div>
+
+    <!-- 五年級戰區 -->
+    <h2 class="section-title">⚔️ 五年級戰區（5上 3-2）</h2>
+    <div class="grid">
+        <!-- 翰林 5上 3-2 -->
+        <div class="card">
+            <div class="tag-group">
+                <div class="card-tag">翰林版</div>
+                <div class="card-tag tag-grade">五年級</div>
+                <div class="card-tag tag-unit">3-2</div>
+            </div>
+            <div class="card-title">清代治臺後期超詳細攻略！開港通商、牡丹社事件、臺灣建省一次搞懂</div>
+            <div class="btn-group">
+                <a href="https://youtu.be/dKTcHqjP4-k" target="_blank" class="btn btn-yt">▶️ 觀看動畫</a>
+                <a href="https://open.spotify.com/episode/3Kw6ulhzRTZjbzL8AZur8Q?si=kYu2UJG7RguEtmchmh2m-g" target="_blank" class="btn btn-sp">🎧 聽 Podcast</a>
+            </div>
+            <a href="https://rfvfgh119.github.io/social-studies-quizzes/%E7%BF%B0%E6%9E%97%E7%A4%BE%E6%9C%835%E4%B8%8A3-2%E9%96%8B%E6%B8%AF%E9%80%9A%E5%95%86%E7%82%BA%E4%BB%80%E9%BA%BC%E6%94%B9%E8%AE%8A%E4%BA%86%E8%87%BA%E7%81%A3%E7%9A%84%E7%99%BC%E5%B1%95%EF%BC%9F.html" target="_blank" class="btn btn-quiz">📝 開始互動測驗</a>
+        </div>
+
+        <!-- 康軒 5上 3-2 -->
+        <div class="card">
+            <div class="tag-group">
+                <div class="card-tag">康軒版</div>
+                <div class="card-tag tag-grade">五年級</div>
+                <div class="card-tag tag-unit">3-2</div>
+            </div>
+            <div class="card-title">別再死背了！平埔族與高山族差異，用遊戲比喻秒懂</div>
+            <div class="btn-group">
+                <a href="https://youtu.be/Oqhey1LAWX4" target="_blank" class="btn btn-yt">▶️ 觀看動畫</a>
+                <a href="https://open.spotify.com/episode/0GBM3tugrmT5rekHQ7ZGWa?si=DWr6q5D0S7mt1ZsjDaU93g" target="_blank" class="btn btn-sp">🎧 聽 Podcast</a>
+            </div>
+            <a href="https://rfvfgh119.github.io/social-studies-quizzes/%E5%BA%B7%E8%BB%92%E7%A4%BE%E6%9C%835%E4%B8%8A3-2%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E5%A6%82%E4%BD%95%E8%88%87%E7%92%B0%E5%A2%83.html" target="_blank" class="btn btn-quiz">📝 開始互動測驗</a>
+        </div>
+
+        <!-- 南一 5上 3-2 -->
+        <div class="card">
+            <div class="tag-group">
+                <div class="card-tag">南一版</div>
+                <div class="card-tag tag-grade">五年級</div>
+                <div class="card-tag tag-unit">3-2</div>
+            </div>
+            <div class="card-title">臺灣山林礦業大解密！3A級歷史大作攻略，考試輕鬆破關</div>
+            <div class="btn-group">
+                <a href="https://youtu.be/fbaUJBmNdKg?si=9UUuZfoK5-nf89W2" target="_blank" class="btn btn-yt">▶️ 觀看動畫</a>
+                <a href="https://open.spotify.com/episode/7hRvQmLA0YgPjn6m1HQlLt?si=_qxC9gPuTHeLdpj1IdUQ7w" target="_blank" class="btn btn-sp">🎧 聽 Podcast</a>
+            </div>
+            <a href="https://rfvfgh119.github.io/social-studies-quizzes/%E5%8D%97%E4%B8%80%E5%9C%8B%E5%B0%8F%E7%A4%BE%E6%9C%835%E4%B8%8A3-2%E5%B1%B1%E4%B8%AD%E7%9A%84%E6%95%85%E4%BA%8B.html" target="_blank" class="btn btn-quiz">📝 開始互動測驗</a>
+        </div>
+    </div>
+
+    <!-- 六年級戰區 -->
+    <h2 class="section-title">⚔️ 六年級戰區（6上 3-2）</h2>
+    <div class="grid">
+        <!-- 翰林 6上 3-2 -->
+        <div class="card">
+            <div class="tag-group">
+                <div class="card-tag">翰林版</div>
+                <div class="card-tag tag-grade">六年級</div>
+                <div class="card-tag tag-unit">3-2</div>
+            </div>
+            <div class="card-title">工業吃電是住宅的3倍！小學社會常考陷阱，一秒破解</div>
+            <div class="btn-group">
+                <a href="https://youtu.be/TqKdMRUJu30" target="_blank" class="btn btn-yt">▶️ 觀看動畫</a>
+                <a href="https://open.spotify.com/episode/0qtl3MWOCeSi3MALuv3qYF?si=58WqgTjCQMmY2maSq6uF-A" target="_blank" class="btn btn-sp">🎧 聽 Podcast</a>
+            </div>
+            <a href="https://rfvfgh119.github.io/social-studies-quizzes/%E7%BF%B0%E6%9E%97%E5%9C%8B%E5%B0%8F%E7%A4%BE%E6%9C%836%E4%B8%8A3-2%E8%83%BD%E6%BA%90%E7%A7%91%E6%8A%80%E5%A6%82%E4%BD%95%E5%85%BC%E9%A1%A7%E7%94%A8%E9%9B%BB%E8%88%87%E7%92%B0%E4%BF%9D%EF%BC%9F.html" target="_blank" class="btn btn-quiz">📝 開始互動測驗</a>
+        </div>
+
+        <!-- 康軒 6上 3-2 -->
+        <div class="card">
+            <div class="tag-group">
+                <div class="card-tag">康軒版</div>
+                <div class="card-tag tag-grade">六年級</div>
+                <div class="card-tag tag-unit">3-2</div>
+            </div>
+            <div class="card-title">臺灣科技島的秘密：為什麼有居民喊『不要科技要西瓜』？</div>
+            <div class="btn-group">
+                <a href="https://youtu.be/KoW3jxqkoG0" target="_blank" class="btn btn-yt">▶️ 觀看動畫</a>
+                <a href="https://open.spotify.com/episode/6EQQrJxkVziYardAsKzEB4?si=QuyZp_adSiaYC6SjxFPdjA" target="_blank" class="btn btn-sp">🎧 聽 Podcast</a>
+            </div>
+            <a href="https://rfvfgh119.github.io/social-studies-quizzes/%E5%BA%B7%E8%BB%92%E7%A4%BE%E6%9C%836%E4%B8%8A3-2%E8%87%BA%E7%81%A3%E5%A6%82%E4%BD%95%E7%99%BC%E5%B1%95%E6%88%90%E7%82%BA%E7%A7%91%E6%8A%80%E5%B3%B6%EF%BC%9F.html" target="_blank" class="btn btn-quiz">📝 開始互動測驗</a>
+        </div>
+
+        <!-- 南一 6上 3-2 -->
+        <div class="card">
+            <div class="tag-group">
+                <div class="card-tag">南一版</div>
+                <div class="card-tag tag-grade">六年級</div>
+                <div class="card-tag tag-unit">3-2</div>
+            </div>
+            <div class="card-title">解鎖臺灣經濟史！為何你家鄉沒Buff？3A大作級解析區域發展與城鄉困境！</div>
+            <div class="btn-group">
+                <a href="https://youtu.be/gB8ZGoQoFdI" target="_blank" class="btn btn-yt">▶️ 觀看動畫</a>
+                <a href="https://open.spotify.com/episode/3ExAp6dIs4azZibE2E5yas?si=Bxv9caepRa20fF6-G4yoFw" target="_blank" class="btn btn-sp">🎧 聽 Podcast</a>
+            </div>
+            <a href="https://rfvfgh119.github.io/social-studies-quizzes/%E5%8D%97%E4%B8%80%E5%9C%8B%E5%B0%8F%E7%A4%BE%E6%9C%836%E4%B8%8A3-2%E8%87%BA%E7%81%A3%E7%9A%84%E5%8D%80%E5%9F%9F%E7%99%BC%E5%B1%95%E8%88%87%E4%BA%A4%E6%B5%81.html" target="_blank" class="btn btn-quiz">📝 開始互動測驗</a>
+        </div>
+    </div>
+</div>
+
+<!-- 燃料補給站 (贊助區) -->
+<div class="support-section">
+    <h3>☕ 給研發中心一劑續航燃料</h3>
+    <p>如果六號叔叔的動畫、Podcast 與互動測驗成功幫孩子打通社會科觀念，歡迎請叔叔喝杯咖啡，支持六號戰情室持續開發！</p>
+    
+    <!-- 記得替換成你的 QR Code 圖片檔名或網址 -->
+    <img src="請貼上你的_QR_Code_圖片網址.jpg" alt="請叔叔喝咖啡 QR Code" class="qr-code">
+    
+    <a href="https://portaly.cc/uncle6/support" target="_blank" class="btn-support">前往線上燃料補給站</a>
+</div>
+
+<footer>
+    © 2026 六號叔叔說故事. All rights reserved.<br>
+    專為國小社會科打造的視覺化歷史彈藥庫。
+</footer>
+
+</body>
+</html>
